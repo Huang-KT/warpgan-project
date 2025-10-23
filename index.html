@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta charset="utf-8" />
+      <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+      <!-- Replace the content tag with appropriate information -->
+      <meta
+         name="description"
+         content="WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting"
+         />
+      <!-- <meta
+         property="og:title"
+         content="WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting"
+         /> -->
+      <!-- <meta
+         property="og:description"
+         content="WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting"
+         /> -->
+      <!-- <meta
+         property="og:url"
+         content="https://github.com/Huang-KT/warpgan-project"
+         /> -->
+      <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+      <!-- <meta property="og:image" content="static/images/mesh.png" /> -->
+      <!-- <meta property="og:image:width" content="856" />
+      <meta property="og:image:height" content="856" /> -->
+      <!-- <meta
+         name="twitter:title"
+         content="WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting"
+         /> -->
+      <!-- <meta
+         name="twitter:description"
+         content="WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting"
+         /> -->
+      <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
+      <!-- <meta name="twitter:image" content="static/images/mesh.png" />
+      <meta name="twitter:card" content="static/images/mesh.png" /> -->
+      <!-- Keywords for your paper to be indexed by-->
+      <meta
+         name="keywords"
+         content="3D GAN inversion, Latent space, 3D geometry reconstruction, Encoders, EG3D, High-fidelity reconstruction, Triplane domain, Adversarial loss, Viewpoint synthesis"
+         />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>WarpGAN</title>
+      <!-- <link rel="icon" type="image/x-icon" href="static/favicon/favicon.ico" /> -->
+      <link
+         href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+         rel="stylesheet"
+         />
+      <link rel="stylesheet" href="static/css/bulma.min.css" />
+      <link rel="stylesheet" href="static/css/bulma-carousel.min.css" />
+      <link rel="stylesheet" href="static/css/bulma-slider.min.css" />
+      <link rel="stylesheet" href="static/css/fontawesome.all.min.css" />
+      <link
+         rel="stylesheet"
+         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"
+         />
+      <link rel="stylesheet" href="static/css/index.css" />
+      <!-- <link rel="icon" href="static/favicon/favicon.svg" /> -->
+
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+      <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+      <script defer src="static/js/fontawesome.all.min.js"></script>
+      <script src="static/js/bulma-carousel.min.js"></script>
+      <script src="static/js/bulma-slider.min.js"></script>
+      <script src="static/js/index.js"></script>
+   </head>
+   <body>
+      <section class="hero">
+         <div class="hero-body">
+            <div class="container is-max-desktop">
+               <div class="columns is-centered">
+                  <div class="column has-text-centered">
+                     <h1 class="title is-1 publication-title">
+                        WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting
+                     </h1>
+                     <h2 class="subtitle is-3 publication-subtitle">
+                        <b>NeurIPS 2025</b>
+                     </h2>
+                     <div class="is-size-5 publication-authors">
+                        <!-- Paper authors -->
+                        <span class="author-block">
+                           <a href="https://github.com/Huang-KT" target="_blank">
+                              Kaitao Huang
+                           </a><sup>1</sup>,
+                        </span>
+                        <span class="author-block">
+                           <a href="https://yanyanxmucs.github.io/Homepage/" target="_blank">
+                              Yan Yan
+                           </a><sup>1</sup>,
+                        </span>
+                        <span class="author-block">
+                           <a href="https://www.homepages.ucl.ac.uk/~ucakjxu/" target="_blank">
+                              Jing-Hao Xue
+                           </a><sup>2</sup>,
+                        </span>
+                        <span class="author-block">
+                           <a href="https://pami.xmu.edu.cn/hanzi/index.htm" target="_blank">
+                              Hanzi Wang
+                           </a><sup>1</sup>
+                        </span>
+                     </div>
+                     <div class="is-size-5 publication-authors">
+                        <span class="author-block"><sup>1</sup>Xiamen University</span>
+                        &nbsp;&nbsp;
+                        <span class="author-block"><sup>2</sup>University College London</span>
+                        <!-- <span class="eql-cntrb">
+                           <small><br /><sup>*</sup>Indicates Equal Contribution
+                           </small>
+                        </span> -->
+                     </div>
+                     <div class="column has-text-centered">
+                        <div class="publication-links">
+                           <!-- Arxiv PDF link -->
+                           <span class="link-block">
+                              <a href="https://arxiv.org/pdf/xxxx.xxxxx" target="_blank"
+                                 class="external-link button is-normal is-rounded is-dark">
+                                 <span class="icon">
+                                    <i class="fas fa-file-pdf"></i>
+                                 </span>
+                                 <span>Paper</span>
+                              </a>
+                           </span>
+                           <!-- Github link -->
+                           <span class="link-block">
+                              <a href="https://github.com/Huang-KT/WarpGAN" target="_blank"
+                                 class="external-link button is-normal is-rounded is-dark">
+                                 <span class="icon">
+                                    <i class="fab fa-github"></i>
+                                 </span>
+                                 <span>Code</span>
+                              </a>
+                           </span>
+                           <!-- ArXiv abstract Link -->
+                           <span class="link-block">
+                              <a href="https://arxiv.org/pdf/xxxx.xxxxx" target="_blank"
+                                 class="external-link button is-normal is-rounded is-dark">
+                                 <span class="icon">
+                                    <i class="ai ai-arxiv"></i>
+                                 </span>
+                                 <span>arXiv</span>
+                              </a>
+                           </span>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!-- Video carousel -->
+      <!-- <section class="hero is-small">
+         <div class="hero-body">
+         <div class="container">
+            <div class="item item-video1">
+               <video
+                  poster=""
+                  id="video1"
+                  autoplay
+                  playsinline
+                  preload="auto"
+                  muted
+                  loop
+                  height="100%"
+                  >
+                  Your video file here
+                  <source src="static/videos/grid_images_last.mp4" type="video/mp4" />
+               </video>
+            </div>
+         </div>
+         <br>
+         <p style="font-size: small; text-align: center;" class="content is-centered">Videos are best viewed on desktop.</p>
+      </section> -->
+      <!-- End video carousel -->
+
+      <!-- Paper abstract -->
+      <section class="section hero is-light">
+         <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+               <div class="column is-four-fifths">
+                  <h2 class="title is-3">Abstract</h2>
+                  <div class="content has-text-justified">
+                     <p>
+                        3D GAN inversion projects a single image into the latent space of a pre-trained 3D GAN to achieve single-shot novel view synthesis, which requires visible regions with high fidelity and occluded regions with realism and multi-view consistency. However, existing methods focus on the reconstruction of visible regions, while the generation of occluded regions relies only on the generative prior of 3D GAN. As a result, the generated occluded regions often exhibit poor quality due to the information loss caused by the low bit-rate latent code. To address this, we introduce the <em>warping-and-inpainting</em> strategy to incorporate image inpainting into 3D GAN inversion and propose a novel 3D GAN inversion method, <b>WarpGAN</b>. Specifically, we first employ a 3D GAN inversion encoder to project the single-view image into a latent code that serves as the input to 3D GAN. Then, we perform warping to a novel view using the depth map generated by 3D GAN. Finally, we develop a novel SVINet, which leverages the symmetry prior and multi-view image correspondence <em>w.r.t.</em> the same latent code to perform inpainting of occluded regions in the warped image. Quantitative and qualitative experiments demonstrate that our method consistently outperforms several state-of-the-art methods.
+                     </p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- End paper abstract -->
+
+      <!-- Paper content -->
+      <section class="hero is-small">
+         <div class="hero-body">
+         <div class="container">
+         <h2 class="title is-3">Overview</h2>
+         <!-- <h3 class="title is-4">Dual Encoder</h3>
+            <p class="justified-text">
+               We have opted to train two separate encoders rather than a single one, each with a specific focus. One encoder is dedicated to capturing visible regions, while the other specializes in occluded regions. This approach allows each encoder to excel at its respective task. By employing our novel stitching pipeline, we can effectively combine the strengths of both encoders, yielding superior results compared to a single encoder that would struggle to handle both tasks with the same level of precision.
+            </p>
+         <br><br><br> -->
+         <div class="item item-video1">
+            <!-- <h3 class="title is-4">Training</h3> -->
+            <img src="static/images/Overview.jpg" width="75%" class="center" alt="Training" />                  
+            <h2 class="has-text-centered">
+               <br>
+               <p class="justified-text">
+                  In this paper, we propose a novel 3D GAN inversion method, <b>WarpGAN</b>, by integrating the <em>warping-and-inpainting</em> strategy into 3D GAN inversion. Specifically, we first train a 3D GAN inversion encoder, which projects the input image into a latent code w<sup>+</sup> (located in the latent space W<sup>+</sup> of the 3D GAN generator). By feeding w<sup>+</sup> into 3D GAN, we compute the depth map of the input image for geometric warping and perform an initial filling of the occluded regions in the warped image. Subsequently, leveraging the symmetry prior and multi-view image correspondence <em>w.r.t.</em> the same latent code in 3D GANs, we train a style-based novel view inpainting network (SVINet). It can inpaint the occluded regions in the warped image from the original view to the novel view. Hence, we can synthesize plausible novel view images with multi-view consistency. To address the unavailability of ground-truth images, we re-warp the image in the novel view back to the original view and feed it to SVINet. Hence, the loss can be calculated between the inpainting result and the input image.
+               </p>
+               <br>
+            </h2>
+         </div>
+         <!-- <div class="item item-video1">
+            <h3 class="title is-4">Inference</h3>
+            <img src="static/images/inference.png" alt="Inference" />                  
+            <h2 class="has-text-centered justified-text">
+               <br>
+               The inference pipeline with dual encoders for full 3D head reconstruction. Given a face portrait with pose π<sub>R</sub>, we can perform 360-degree rendering from any given pose π<sub>Novel</sub>. Here E<sub>1</sub> refers to the encoder which is trained with <b>occlusion aware discriminator</b> whereas E<sub>2</sub> is trained without the discriminator to maximize reconstruction in visible regions.
+            </h2>
+         </div> -->
+      </section>
+      <!-- Youtube video -->
+
+      <!-- <section class="hero is-small is-light">
+         <div class="hero-body">
+         <div class="container">
+         <h2 class="title is-3">More Results</h2>
+         <div class="item item-video1">
+            <video
+               poster=""
+               id="video1"
+               autoplay
+               playsinline
+               preload="auto"
+               muted
+               loop
+               height="100%"
+               >
+               Your video file here
+               <source src="static/videos/grid_2.mp4" type="video/mp4" />
+            </video>
+            <h2 class="subtitle has-text-centered">
+               <br>
+               Qualitative results of our method on the different human faces.
+            </h2>
+         </div>
+      </section> -->
+
+      <!-- <section class="hero is-small  is-light">
+         <div class="hero-body">
+         <div class="container">
+         <h2 class="title is-3">Mesh Visualization Results</h2>
+         <div class="item item-video1">
+            <video
+               poster=""
+               id="video1"
+               autoplay
+               playsinline
+               preload="auto"
+               muted
+               loop
+               height="100%"
+               >
+               Your video file here
+               <source src="static/videos/mesh_grid_last.mp4" type="video/mp4" />
+            </video>
+            <h2 class="subtitle has-text-centered">
+               <br>
+               Qualitative results of our method on the different human faces and their corresponding meshes.
+               <p style="font-size: small;">We recognize that, in certain cases, the artifacts are visible in the back middle of the head and are more noticeable in the mesh rendering. Additional research and improvements are required.</p>
+            </h2>
+         </div>
+      </section> -->
+      <!-- End youtube video -->
+      
+      <!-- Paper poster -->
+      <!-- <section class="hero is-small">
+         <div class="hero-body">
+         <div class="container">
+         <h2 class="title is-3">Comparison With Other Methods</h2>
+         <div class="item item-video1">
+            <video
+               poster=""
+               id="video1"
+               autoplay
+               playsinline
+               preload="auto"
+               muted
+               loop
+               height="100%"
+               >
+               Your video file here
+               <source src="static/videos/comparison_with_titles.mp4" type="video/mp4" />
+            </video>
+            <h2 class="subtitle has-text-centered justified-text">
+               <br>
+               Qualitative result comparions of our method with varying different methods.
+               <p style="font-size: small;">For GOAE, we trained the model on our dataset, and it generated realistic results for the input view. However, while multi-view consistency was achieved, the overall realism across views was lacking. Further tuning could improve the visual quality.</p>
+
+            </h2>
+         </div>
+      </section> -->
+      <!--End paper poster -->
+      <!--BibTex citation -->
+      <section class="section" id="BibTeX">
+         <div class="container is-max-desktop content">
+            <h2 class="title">BibTeX</h2>
+<pre><code>@misc{huang2025warpgan,
+   title={WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting},
+   author={Kaitao Huang, Yan Yan, Jing-Hao Xue, Hanzi Wang},
+   year={2025}, <!-- eprint={2409.20530}, -->
+   archivePrefix={NeurIPS},
+   primaryClass={cs.CV}, <!-- url={https://arxiv.org/abs/2409.20530},  -->
+}</code></pre>
+         </div>
+      </section>
+      <!--End BibTex citation -->
+      <footer class="footer">
+         <div class="container">
+            <div class="columns is-centered">
+               <div class="column is-8">
+                  <div class="content">
+                     <p>
+                        This page was built using the
+                        <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">
+                           Academic Project Page Template
+                        </a>
+                        which was adopted from the
+                        <a href="https://nerfies.github.io" target="_blank">
+                           Nerfies
+                        </a>project page. <br />
+                        This website is licensed under a
+                        <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">
+                           Creative Commons Attribution-ShareAlike 4.0 International License
+                        </a>.
+                     </p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!-- Statcounter tracking code -->
+      <!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+      <!-- End of Statcounter Code -->
+   </body>
+</html>
