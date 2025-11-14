@@ -8,37 +8,10 @@
          name="description"
          content="WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting"
          />
-      <!-- <meta
-         property="og:title"
-         content="WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting"
-         /> -->
-      <!-- <meta
-         property="og:description"
-         content="WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting"
-         /> -->
-      <!-- <meta
-         property="og:url"
-         content="https://github.com/Huang-KT/warpgan-project"
-         /> -->
-      <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-      <!-- <meta property="og:image" content="static/images/mesh.png" /> -->
-      <!-- <meta property="og:image:width" content="856" />
-      <meta property="og:image:height" content="856" /> -->
-      <!-- <meta
-         name="twitter:title"
-         content="WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting"
-         /> -->
-      <!-- <meta
-         name="twitter:description"
-         content="WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting"
-         /> -->
-      <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-      <!-- <meta name="twitter:image" content="static/images/mesh.png" />
-      <meta name="twitter:card" content="static/images/mesh.png" /> -->
       <!-- Keywords for your paper to be indexed by-->
       <meta
          name="keywords"
-         content="3D GAN inversion, Latent space, 3D geometry reconstruction, Encoders, EG3D, High-fidelity reconstruction, Triplane domain, Adversarial loss, Viewpoint synthesis"
+         content="3D GAN inversion, Latent Space, Encoders, EG3D, High-fidelity reconstruction, Triplane, Adversarial, Novel View Synthesis, Inpainting, Warp, Style"
          />
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <title>WarpGAN</title>
@@ -113,7 +86,7 @@
                         <div class="publication-links">
                            <!-- Arxiv PDF link -->
                            <span class="link-block">
-                              <a href="https://arxiv.org/pdf/xxxx.xxxxx" target="_blank"
+                              <a href="https://arxiv.org/abs/2511.08178" target="_blank"
                                  class="external-link button is-normal is-rounded is-dark">
                                  <span class="icon">
                                     <i class="fas fa-file-pdf"></i>
@@ -133,7 +106,7 @@
                            </span>
                            <!-- ArXiv abstract Link -->
                            <span class="link-block">
-                              <a href="https://arxiv.org/pdf/xxxx.xxxxx" target="_blank"
+                              <a href="https://arxiv.org/abs/2511.08178" target="_blank"
                                  class="external-link button is-normal is-rounded is-dark">
                                  <span class="icon">
                                     <i class="ai ai-arxiv"></i>
@@ -150,28 +123,20 @@
       </section>
 
       <!-- Video carousel -->
-      <!-- <section class="hero is-small">
+      <section class="hero is-small">
          <div class="hero-body">
-         <div class="container">
+         <!-- <div class="container"> -->
+         <div class="container" style="max-width: 1000px;">
             <div class="item item-video1">
-               <video
-                  poster=""
-                  id="video1"
-                  autoplay
-                  playsinline
-                  preload="auto"
-                  muted
-                  loop
-                  height="100%"
-                  >
-                  Your video file here
-                  <source src="static/videos/grid_images_last.mp4" type="video/mp4" />
+               <video poster="" id="video1" autoplay playsinline preload="auto" muted loop height="100%">
+                  <!-- Your video file here -->
+                  <source src="static/videos/teaser.mp4" type="video/mp4" />
                </video>
             </div>
          </div>
-         <br>
-         <p style="font-size: small; text-align: center;" class="content is-centered">Videos are best viewed on desktop.</p>
-      </section> -->
+         <!-- <br>
+         <p style="font-size: small; text-align: center;" class="content is-centered">Videos are best viewed on desktop.</p> -->
+      </section>
       <!-- End video carousel -->
 
       <!-- Paper abstract -->
@@ -196,11 +161,6 @@
          <div class="hero-body">
          <div class="container">
          <h2 class="title is-3">Overview</h2>
-         <!-- <h3 class="title is-4">Dual Encoder</h3>
-            <p class="justified-text">
-               We have opted to train two separate encoders rather than a single one, each with a specific focus. One encoder is dedicated to capturing visible regions, while the other specializes in occluded regions. This approach allows each encoder to excel at its respective task. By employing our novel stitching pipeline, we can effectively combine the strengths of both encoders, yielding superior results compared to a single encoder that would struggle to handle both tasks with the same level of precision.
-            </p>
-         <br><br><br> -->
          <div class="item item-video1">
             <!-- <h3 class="title is-4">Training</h3> -->
             <img src="static/images/Overview.jpg" width="75%" class="center" alt="Training" />                  
@@ -212,111 +172,47 @@
                <br>
             </h2>
          </div>
-         <!-- <div class="item item-video1">
-            <h3 class="title is-4">Inference</h3>
-            <img src="static/images/inference.png" alt="Inference" />                  
-            <h2 class="has-text-centered justified-text">
-               <br>
-               The inference pipeline with dual encoders for full 3D head reconstruction. Given a face portrait with pose π<sub>R</sub>, we can perform 360-degree rendering from any given pose π<sub>Novel</sub>. Here E<sub>1</sub> refers to the encoder which is trained with <b>occlusion aware discriminator</b> whereas E<sub>2</sub> is trained without the discriminator to maximize reconstruction in visible regions.
-            </h2>
-         </div> -->
       </section>
-      <!-- Youtube video -->
 
-      <!-- <section class="hero is-small is-light">
-         <div class="hero-body">
+     <section class="hero is-small">  <!-- is-light -->
+      <div class="hero-body">
          <div class="container">
-         <h2 class="title is-3">More Results</h2>
-         <div class="item item-video1">
-            <video
-               poster=""
-               id="video1"
-               autoplay
-               playsinline
-               preload="auto"
-               muted
-               loop
-               height="100%"
-               >
-               Your video file here
-               <source src="static/videos/grid_2.mp4" type="video/mp4" />
-            </video>
-            <h2 class="subtitle has-text-centered">
-               <br>
-               Qualitative results of our method on the different human faces.
-            </h2>
-         </div>
-      </section> -->
-
-      <!-- <section class="hero is-small  is-light">
-         <div class="hero-body">
-         <div class="container">
-         <h2 class="title is-3">Mesh Visualization Results</h2>
-         <div class="item item-video1">
-            <video
-               poster=""
-               id="video1"
-               autoplay
-               playsinline
-               preload="auto"
-               muted
-               loop
-               height="100%"
-               >
-               Your video file here
-               <source src="static/videos/mesh_grid_last.mp4" type="video/mp4" />
-            </video>
-            <h2 class="subtitle has-text-centered">
-               <br>
-               Qualitative results of our method on the different human faces and their corresponding meshes.
-               <p style="font-size: small;">We recognize that, in certain cases, the artifacts are visible in the back middle of the head and are more noticeable in the mesh rendering. Additional research and improvements are required.</p>
-            </h2>
-         </div>
-      </section> -->
-      <!-- End youtube video -->
+            <h2 class="title is-3">Editing Results</h2>
+            <div class="item item-video1">
+               <video id="video1" autoplay playsinline preload="auto" muted loop width="1000" style="display:block;margin:0 auto;">
+                  <source src="static/videos/editing.mp4" type="video/mp4">
+               </video>
       
-      <!-- Paper poster -->
-      <!-- <section class="hero is-small">
-         <div class="hero-body">
-         <div class="container">
-         <h2 class="title is-3">Comparison With Other Methods</h2>
-         <div class="item item-video1">
-            <video
-               poster=""
-               id="video1"
-               autoplay
-               playsinline
-               preload="auto"
-               muted
-               loop
-               height="100%"
-               >
-               Your video file here
-               <source src="static/videos/comparison_with_titles.mp4" type="video/mp4" />
-            </video>
-            <h2 class="subtitle has-text-centered justified-text">
-               <br>
-               Qualitative result comparions of our method with varying different methods.
-               <p style="font-size: small;">For GOAE, we trained the model on our dataset, and it generated realistic results for the input view. However, while multi-view consistency was achieved, the overall realism across views was lacking. Further tuning could improve the visual quality.</p>
-
-            </h2>
+               <h2 class="subtitle has-text-centered">
+                  <br>
+                  Image attribute editing results obtained by our method.
+                  <!-- <p style="font-size: small;">
+                     The edited attributes include "Elsa", "Anger", "Old", "Young", and "Surprised".
+                  </p> -->
+               </h2>
+            </div>
          </div>
-      </section> -->
-      <!--End paper poster -->
+      </div>
+    </section>
+
       <!--BibTex citation -->
       <section class="section" id="BibTeX">
          <div class="container is-max-desktop content">
             <h2 class="title">BibTeX</h2>
-<pre><code>@misc{huang2025warpgan,
-   title={WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting},
-   author={Kaitao Huang, Yan Yan, Jing-Hao Xue, Hanzi Wang},
-   year={2025}, <!-- eprint={2409.20530}, -->
-   archivePrefix={NeurIPS},
-   primaryClass={cs.CV}, <!-- url={https://arxiv.org/abs/2409.20530},  -->
-}</code></pre>
+<pre><code>@misc{huang2025warpganwarpingguided3dgan,
+   title={WarpGAN: Warping-Guided 3D GAN Inversion with Style-Based Novel View Inpainting}, 
+   author={Kaitao Huang and Yan Yan and Jing-Hao Xue and Hanzi Wang},
+   year={2025},
+   eprint={2511.08178},
+   archivePrefix={arXiv},
+   primaryClass={cs.CV},
+   url={https://arxiv.org/abs/2511.08178}, 
+}
+</code></pre>
          </div>
       </section>
       <!--End BibTex citation -->
+
       <footer class="footer">
          <div class="container">
             <div class="columns is-centered">
